@@ -1,0 +1,2 @@
+* text=auto eol=lf
+data/crossing_logs/*.log -text
