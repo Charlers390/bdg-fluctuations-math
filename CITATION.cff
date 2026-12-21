@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the accompanying manuscript."
+message: "Please cite this software version when using these numerical certificates."
 title: "BDG fluctuations: numerical certificates for the four-dimensional smeared action"
 type: software
 authors:
@@ -9,3 +9,5 @@ authors:
     affiliation: "Independent Researcher, Bengbu, Anhui, China"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25451705"
+url: "https://doi.org/10.5281/zenodo.25451704"

@@ -37,7 +37,7 @@ The runner reads the versioned logs in `data/crossing_logs/`. Keep this director
 
 ## Citation and license
 
-Cite version 1.0.0 using [CITATION.cff](CITATION.cff). The source is distributed under the [MIT license](LICENSE).
+Cite [version 1.0.0](https://doi.org/10.5281/zenodo.25451705) using [CITATION.cff](CITATION.cff). The [Zenodo project record](https://doi.org/10.5281/zenodo.25451704) covers all releases. The source is distributed under the [MIT license](LICENSE).
 
 ## Theorem-to-Certificate Map
 
