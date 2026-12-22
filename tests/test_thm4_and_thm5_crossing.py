@@ -40,7 +40,9 @@ class TestThm4AndThm5Crossing(unittest.TestCase):
 
 
     def test_finite_smearing_complete_cover(self):
-        assert neg.certify() < -3
+        self.assertLessEqual(neg.certify(), Q(-3302213, 10**6))
+        self.assertGreater(neg.tail(7, 50, 38), 57000)
+        self.assertTrue(Q(1,100000) < neg.tail(7, 72, 38) < Q(11,1000000))
 
 
     def test_spacelike_euler_identity(self):

@@ -4,6 +4,10 @@ Numerical companion to *Unconditional Variance Bounds and Quantitative Central L
 
 The scripts evaluate bounds for Poisson sprinklings on Minkowski diamonds and cosmological past cones. The manuscript supplies the geometric arguments, asymptotic estimates and proof of uniqueness.
 
+## Correction to the crossing certificate
+
+This local revision (1.0.1) uses degree 72 and bounds the exponential remainder with 2R. For partially retained overlaps, U + V - eps v can exceed one. The polynomial still uses R. Run the corrected certificate with `python -m certificates.cert_thm4_crossing_negative`. Its upper bound is -3302213/1000000.
+
 ## Run from a source checkout
 
 Use Python 3.9 or later. Create an isolated environment in the repository root.
@@ -37,7 +41,7 @@ The runner reads the versioned logs in `data/crossing_logs/`. Keep this director
 
 ## Citation and license
 
-Cite [version 1.0.0](https://doi.org/10.5281/zenodo.25451705) using [CITATION.cff](CITATION.cff). The [Zenodo project record](https://doi.org/10.5281/zenodo.25451704) covers all releases. The source is distributed under the [MIT license](LICENSE).
+Use [CITATION.cff](CITATION.cff) for this revision. The [archived baseline](https://doi.org/10.5281/zenodo.25451705) is version 1.0.0 and predates the correction. The [Zenodo project record](https://doi.org/10.5281/zenodo.25451704) covers all releases. The source is distributed under the [MIT license](LICENSE).
 
 ## Theorem-to-Certificate Map
 

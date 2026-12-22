@@ -115,8 +115,9 @@ def tail(R,N,J):
     err = CINV*6*R*201*e
     for (a,b,m),mass in zip(CLASSES,(72,2,2)):
         # Triangle bound over both single shifts and the pure double difference.
+        # U+V-eps*v can exceed one. Only the exponential remainder needs 2R.
         def norm(i,j):
-            return sum(Q(abs(x)*R**(N+1-sum(k)),720*fac(N+1-sum(k)))
+            return sum(Q(abs(x)*(2*R)**(N+1-sum(k)),720*fac(N+1-sum(k)))
                        for k,x in ep.shift_poly(R,i,j).items())
         err += mass*(norm(a,b)+(2*a*norm(1,0)+2*b*norm(0,1) if a+b==2 else 0))
     return err
@@ -206,10 +207,10 @@ def upper(data,R,N,J):
 
 
 def certify():
-    N,J = 50,38
+    N,J = 72,38
     value = upper(coefficients(N,J),7,N,J)
     margin = Q(-(-value*10**6).__floor__(),10**6)
-    if margin >= -3:
+    if margin > Q(-3302213,10**6):
         raise ArithmeticError(margin)
     return margin
 
